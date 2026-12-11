@@ -27,13 +27,10 @@ docker run --rm -p 3000:3000 nodejs-starter
 
 1. Click **Use this template** on GitHub to get your own copy of this repo.
 2. Edit the site in `public/`, and add API routes in `server.js`.
-3. Push. The **Build image** workflow publishes your image to
-   `ghcr.io/<your-account>/<your-repo>` (`<VERSION>` from the `VERSION` file, plus
-   `<VERSION>-<commit>`).
-4. On GitHub, open the package's settings and make it public (or keep it private and give
-   StackBlaze credentials for it).
-5. In StackBlaze, add a service from that Docker image. The app listens on `PORT`
-   (default `3000`) and answers health checks on `/health`.
+3. Push to GitHub.
+4. In StackBlaze, add a service from your GitHub repository. StackBlaze builds it from the
+   `Dockerfile`, and every push redeploys it. The app listens on `PORT` (default `3000`) and
+   answers health checks on `/health`.
 
 ## Configuration
 
