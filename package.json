@@ -1,0 +1,19 @@
+{
+  "name": "nodejs-starter",
+  "version": "1.0.0",
+  "description": "A minimal Express app that serves a static site, ready to deploy on StackBlaze.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

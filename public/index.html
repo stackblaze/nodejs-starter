@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Node.js starter</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <p class="status"><span class="dot"></span> Running on Node.js <span id="node">…</span></p>
+    <h1>Your Node.js app is live.</h1>
+    <p class="lead">This page is a static file served by Express. Change it, add pages, or put an API
+      next to it: everything you need is in three files.</p>
+
+    <ol class="steps">
+      <li>
+        <h2>Edit the site</h2>
+        <p>Files in <code>public/</code> are served as-is. Start with <code>public/index.html</code>
+          and <code>public/styles.css</code>.</p>
+      </li>
+      <li>
+        <h2>Add an API</h2>
+        <p>Routes live in <code>server.js</code>. Try <a href="/api/info"><code>GET /api/info</code></a>,
+          then add your own with <code>app.get()</code>.</p>
+      </li>
+      <li>
+        <h2>Ship it</h2>
+        <p>Push to your copy of the repo. The build workflow publishes a new image, and your next
+          deploy runs it.</p>
+      </li>
+    </ol>
+
+    <footer>
+      <span>Uptime <b id="uptime">…</b></span>
+      <a href="/health">/health</a>
+      <a href="https://expressjs.com/en/5x/api.html">Express docs</a>
+    </footer>
+  </main>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
